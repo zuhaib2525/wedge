@@ -1,0 +1,7 @@
+/build*/
+/bench/data/
+/bench/results/*.tmp
+.cache/
+.DS_Store
+__pycache__/
+compile_commands.json

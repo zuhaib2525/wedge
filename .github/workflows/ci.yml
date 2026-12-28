@@ -1,0 +1,61 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: gcc, os: ubuntu-24.04, cxx: g++ }
+          - { name: clang, os: ubuntu-24.04, cxx: clang++ }
+          - { name: arm64, os: ubuntu-24.04-arm, cxx: g++ }
+          - { name: macos-arm64, os: macos-15, cxx: clang++ }
+    name: ${{ matrix.name }}
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: cmake -S . -B build -DCMAKE_CXX_COMPILER=${{ matrix.cxx }} -DWEDGE_WERROR=ON -DWEDGE_BUILD_BENCH=ON
+      - run: cmake --build build --parallel 4
+      - run: ctest --test-dir build --output-on-failure --parallel 4
+
+  sanitizers:
+    strategy:
+      fail-fast: false
+      matrix:
+        sanitizer: ["address,undefined", thread]
+    name: ${{ matrix.sanitizer }}
+    runs-on: ubuntu-24.04
+    env:
+      UBSAN_OPTIONS: halt_on_error=1
+    steps:
+      - uses: actions/checkout@v4
+      - run: >
+          cmake -S . -B build -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_CXX_COMPILER=clang++
+          "-DWEDGE_SANITIZE=${{ matrix.sanitizer }}"
+      - run: cmake --build build --parallel 4
+      - run: ctest --test-dir build --output-on-failure
+
+  fuzz:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: >
+          cmake -S . -B build -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_CXX_COMPILER=clang++
+          -DWEDGE_SANITIZE=address,undefined -DWEDGE_BUILD_FUZZERS=ON -DWEDGE_BUILD_TESTS=OFF
+      - run: cmake --build build --parallel 4
+      - run: build/fuzz/fuzz_query -max_total_time=60 -max_len=160
+      - run: build/fuzz/fuzz_rows -max_total_time=60
+
+  format:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: clang-format-18 --version
+      - run: git ls-files '*.cc' '*.h' | xargs clang-format-18 --dry-run --Werror

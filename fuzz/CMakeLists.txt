@@ -1,0 +1,6 @@
+foreach(target query rows)
+  add_executable(fuzz_${target} ${target}.cc)
+  target_link_libraries(fuzz_${target} PRIVATE wedge)
+  target_compile_options(fuzz_${target} PRIVATE -fsanitize=fuzzer)
+  target_link_options(fuzz_${target} PRIVATE -fsanitize=fuzzer)
+endforeach()

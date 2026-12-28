@@ -1,0 +1,22 @@
+file(MAKE_DIRECTORY ${WORK})
+file(WRITE ${WORK}/edges.csv "from,to\n10,20\n20,30\n10,30\n30,-5\n")
+
+function(expect status output)
+  execute_process(COMMAND ${WEDGE} ${ARGN}
+    RESULT_VARIABLE actual_status OUTPUT_VARIABLE actual ERROR_VARIABLE errors)
+  if(NOT actual_status EQUAL status OR NOT actual STREQUAL output)
+    message(FATAL_ERROR "wedge ${ARGN}\nstatus ${actual_status}, output '${actual}'\n${errors}")
+  endif()
+endfunction()
+
+set(load --load E=${WORK}/edges.csv)
+expect(0 "1\n" ${load} "Q(*) :- E(a,b), E(b,c), E(a,c).")
+expect(0 "30\t-5\n" ${load} --rows "Q(a,b) :- E(a,b), b < a.")
+expect(0 "0\n" ${load} "Q(*) :- E(a,99).")
+expect(0 "1\n" ${load} "Q(*) :- E(10,20).")
+expect(1 "" ${load} "Q(*) :- E(a).")
+expect(1 "" ${load} "Q(*) :- F(a,b).")
+expect(1 "" --load E=${WORK}/missing.csv "Q(*) :- E(a,b).")
+expect(2 "" ${load})
+expect(2 "" ${load} --threads 0 "Q(*) :- E(a,b).")
+expect(2 "" --load)
