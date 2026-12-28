@@ -20,7 +20,7 @@ jobs:
     name: ${{ matrix.name }}
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: cmake -S . -B build -DCMAKE_CXX_COMPILER=${{ matrix.cxx }} -DWEDGE_WERROR=ON -DWEDGE_BUILD_BENCH=ON
       - run: cmake --build build --parallel 4
       - run: ctest --test-dir build --output-on-failure --parallel 4
@@ -35,7 +35,7 @@ jobs:
     env:
       UBSAN_OPTIONS: halt_on_error=1
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: >
           cmake -S . -B build -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_CXX_COMPILER=clang++
           "-DWEDGE_SANITIZE=${{ matrix.sanitizer }}"
@@ -45,7 +45,7 @@ jobs:
   fuzz:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: >
           cmake -S . -B build -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_CXX_COMPILER=clang++
           -DWEDGE_SANITIZE=address,undefined -DWEDGE_BUILD_FUZZERS=ON -DWEDGE_BUILD_TESTS=OFF
@@ -56,6 +56,6 @@ jobs:
   format:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: clang-format-18 --version
       - run: git ls-files '*.cc' '*.h' | xargs clang-format-18 --dry-run --Werror

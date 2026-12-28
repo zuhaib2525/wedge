@@ -125,8 +125,8 @@ flowchart LR
 
 ## Build and use
 
-You need CMake 3.24 and a C++20 compiler. Tested on x86-64 Linux with GCC 13 and Clang 18, and on ARM64 Linux
-under emulation. macOS should work but has not been tried yet.
+You need CMake 3.24 and a C++20 compiler. Every push is tested on x86-64 Linux with GCC 13 and Clang 18, on ARM64
+Linux, and on macOS with Apple silicon.
 
 ```sh
 cmake -S . -B build
@@ -169,7 +169,7 @@ downloaded and not included here. The script stops if any two systems return dif
 - Everything is in memory. Indexes are rebuilt for every query and never cached.
 - `--rows` holds the full result in memory, and there is no query time limit.
 - The planner knows only row counts and distinct counts, so it can choose poor orders on skewed data.
-- The NEON code passes the test suite under emulation. Its speed has not been measured on real hardware.
+- The speed of the NEON code has not been measured. It passes the test suite on ARM64 Linux and Apple silicon.
 
 ## Next
 
