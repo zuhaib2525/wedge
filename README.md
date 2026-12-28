@@ -87,7 +87,7 @@ to dense codes while loading, which is also excluded; the inputs were already sm
   whole relations before every query.
 - On the `deezer-hr` 4-cycle the shortcut picks a worse order and is 1.6 times *slower* than without it. The
   planner's estimates assume uniform data.
-- Two vCPUs say little about scaling. Going from one thread to two gave 1.5 to 2.1 times on triangles, cliques
+- Two vCPUs say little about scaling. Going from one thread to two gave 1.5 to 2.2 times on triangles, cliques
   and diamonds. Nothing larger has been measured.
 
 ## How it works
@@ -125,7 +125,8 @@ flowchart LR
 
 ## Build and use
 
-You need CMake 3.24 and a C++20 compiler. Linux and macOS are supported, on x86-64 and ARM64.
+You need CMake 3.24 and a C++20 compiler. Tested on x86-64 Linux with GCC 13 and Clang 18, and on ARM64 Linux
+under emulation. macOS should work but has not been tried yet.
 
 ```sh
 cmake -S . -B build
