@@ -276,6 +276,2920 @@
    ],
    "count": 20203506,
    "work": 112806053
+  },
+  {
+   "graph": "facebook-artist",
+   "pattern": "diamond",
+   "system": "duckdb",
+   "threads": 1,
+   "seconds": [
+    8.738093300999935,
+    8.351943437000045,
+    8.15870860799987
+   ],
+   "count": 20203506
+  },
+  {
+   "graph": "facebook-artist",
+   "pattern": "diamond",
+   "system": "kuzu",
+   "threads": 1,
+   "seconds": [
+    8.93800528599968,
+    9.071622526000283,
+    9.077570657000251
+   ],
+   "count": 20203506
+  },
+  {
+   "graph": "facebook-artist",
+   "pattern": "diamond",
+   "system": "wedge",
+   "threads": 2,
+   "seconds": [
+    0.310052,
+    0.35675999999999997,
+    0.286122
+   ],
+   "prepare": [
+    0.042876,
+    0.03723,
+    0.036607
+   ],
+   "count": 20203506,
+   "work": 123387598
+  },
+  {
+   "graph": "facebook-artist",
+   "pattern": "diamond",
+   "system": "wedge, no split",
+   "threads": 2,
+   "seconds": [
+    0.320168,
+    0.259788,
+    0.290304
+   ],
+   "prepare": [
+    0.037586,
+    0.035831,
+    0.035234
+   ],
+   "count": 20203506,
+   "work": 113128616
+  },
+  {
+   "graph": "facebook-artist",
+   "pattern": "diamond",
+   "system": "duckdb",
+   "threads": 2,
+   "seconds": [
+    4.5899927319997005,
+    4.664814681999815,
+    4.595490979999795
+   ],
+   "count": 20203506
+  },
+  {
+   "graph": "facebook-artist",
+   "pattern": "diamond",
+   "system": "kuzu",
+   "threads": 2,
+   "seconds": [
+    8.828137345999949,
+    10.063031997000053,
+    10.034151135999764
+   ],
+   "count": 20203506
+  },
+  {
+   "graph": "facebook-artist",
+   "pattern": "4-cycle",
+   "system": "wedge",
+   "threads": 1,
+   "seconds": [
+    4.844868,
+    5.135524,
+    4.992151000000001
+   ],
+   "prepare": [
+    0.05414,
+    0.059178,
+    0.080199
+   ],
+   "count": 137217890,
+   "work": 1088268386
+  },
+  {
+   "graph": "facebook-artist",
+   "pattern": "4-cycle",
+   "system": "wedge, no split",
+   "threads": 1,
+   "seconds": [
+    5.067088,
+    4.668596,
+    4.657563
+   ],
+   "prepare": [
+    0.06443,
+    0.054022,
+    0.050254
+   ],
+   "count": 137217890,
+   "work": 1088268386
+  },
+  {
+   "graph": "facebook-artist",
+   "pattern": "4-cycle",
+   "system": "duckdb",
+   "threads": 1,
+   "seconds": [
+    9.991311714999938,
+    9.693221042000005,
+    9.715417388999867
+   ],
+   "count": 137217890
+  },
+  {
+   "graph": "facebook-artist",
+   "pattern": "4-cycle",
+   "system": "kuzu",
+   "threads": 1,
+   "failure": "timed out"
+  },
+  {
+   "graph": "facebook-artist",
+   "pattern": "4-cycle",
+   "system": "wedge",
+   "threads": 2,
+   "seconds": [
+    2.525169,
+    2.558343,
+    2.5072189999999996
+   ],
+   "prepare": [
+    0.038334,
+    0.035665,
+    0.030575
+   ],
+   "count": 137217890,
+   "work": 1088590949
+  },
+  {
+   "graph": "facebook-artist",
+   "pattern": "4-cycle",
+   "system": "wedge, no split",
+   "threads": 2,
+   "seconds": [
+    2.573337,
+    4.028565,
+    4.195504
+   ],
+   "prepare": [
+    0.037207,
+    0.035669,
+    0.035042
+   ],
+   "count": 137217890,
+   "work": 1088590949
+  },
+  {
+   "graph": "facebook-artist",
+   "pattern": "4-cycle",
+   "system": "duckdb",
+   "threads": 2,
+   "seconds": [
+    5.698953868999979,
+    5.145904318999783,
+    5.2847886819999985
+   ],
+   "count": 137217890
+  },
+  {
+   "graph": "facebook-artist",
+   "pattern": "4-cycle",
+   "system": "kuzu",
+   "threads": 2,
+   "failure": "timed out"
+  },
+  {
+   "graph": "facebook-artist",
+   "pattern": "3-path",
+   "system": "wedge",
+   "threads": 1,
+   "seconds": [
+    0.062408000000000005,
+    0.056434000000000005,
+    0.057137999999999994
+   ],
+   "prepare": [
+    0.049459,
+    0.04361,
+    0.044187
+   ],
+   "count": 1555986720,
+   "work": 40709339
+  },
+  {
+   "graph": "facebook-artist",
+   "pattern": "3-path",
+   "system": "wedge, no split",
+   "threads": 1,
+   "seconds": [
+    0.629787,
+    0.6156499999999999,
+    0.5614480000000001
+   ],
+   "prepare": [
+    0.04963,
+    0.058576,
+    0.047328
+   ],
+   "count": 1555986720,
+   "work": 1595921317
+  },
+  {
+   "graph": "facebook-artist",
+   "pattern": "3-path",
+   "system": "duckdb",
+   "threads": 1,
+   "seconds": [
+    5.62519419399996,
+    5.690540317000341,
+    5.48452227100006
+   ],
+   "count": 1555986720
+  },
+  {
+   "graph": "facebook-artist",
+   "pattern": "3-path",
+   "system": "kuzu",
+   "threads": 1,
+   "seconds": [
+    1.8328554839999924,
+    1.8061465669998142,
+    1.8457557950000592
+   ],
+   "count": 1555986720
+  },
+  {
+   "graph": "facebook-artist",
+   "pattern": "3-path",
+   "system": "wedge",
+   "threads": 2,
+   "seconds": [
+    0.04382,
+    0.041188,
+    0.041122
+   ],
+   "prepare": [
+    0.036344,
+    0.030364,
+    0.032352
+   ],
+   "count": 1555986720,
+   "work": 40709339
+  },
+  {
+   "graph": "facebook-artist",
+   "pattern": "3-path",
+   "system": "wedge, no split",
+   "threads": 2,
+   "seconds": [
+    0.339339,
+    1.247951,
+    0.35779900000000003
+   ],
+   "prepare": [
+    0.037042,
+    0.036047,
+    0.03459
+   ],
+   "count": 1555986720,
+   "work": 1596243880
+  },
+  {
+   "graph": "facebook-artist",
+   "pattern": "3-path",
+   "system": "duckdb",
+   "threads": 2,
+   "seconds": [
+    2.744602339999801,
+    2.8222006290002355,
+    2.8962128110001686
+   ],
+   "count": 1555986720
+  },
+  {
+   "graph": "facebook-artist",
+   "pattern": "3-path",
+   "system": "kuzu",
+   "threads": 2,
+   "seconds": [
+    1.8010009879999416,
+    1.7347714989996348,
+    1.7566873499999929
+   ],
+   "count": 1555986720
+  },
+  {
+   "graph": "facebook-artist",
+   "pattern": "lookup",
+   "system": "wedge",
+   "threads": 1,
+   "seconds": [
+    0.016125,
+    0.007783,
+    0.007224
+   ],
+   "prepare": [
+    0.016108,
+    0.007775,
+    0.007217
+   ],
+   "count": 307,
+   "work": 324
+  },
+  {
+   "graph": "facebook-artist",
+   "pattern": "lookup",
+   "system": "wedge, no split",
+   "threads": 1,
+   "seconds": [
+    0.017062,
+    0.010138,
+    0.009214
+   ],
+   "prepare": [
+    0.017044,
+    0.01013,
+    0.009191
+   ],
+   "count": 307,
+   "work": 324
+  },
+  {
+   "graph": "facebook-artist",
+   "pattern": "lookup",
+   "system": "duckdb",
+   "threads": 1,
+   "seconds": [
+    0.005034153999986302,
+    0.0039379499999085965,
+    0.0035681950002981466
+   ],
+   "count": 307
+  },
+  {
+   "graph": "facebook-artist",
+   "pattern": "lookup",
+   "system": "kuzu",
+   "threads": 1,
+   "seconds": [
+    0.008592867000061233,
+    0.0039008749999993597,
+    0.0037028779997854144
+   ],
+   "count": 307
+  },
+  {
+   "graph": "facebook-artist",
+   "pattern": "lookup",
+   "system": "wedge",
+   "threads": 2,
+   "seconds": [
+    0.018112,
+    0.010888,
+    0.009633
+   ],
+   "prepare": [
+    0.017732,
+    0.01071,
+    0.009502
+   ],
+   "count": 307,
+   "work": 324
+  },
+  {
+   "graph": "facebook-artist",
+   "pattern": "lookup",
+   "system": "wedge, no split",
+   "threads": 2,
+   "seconds": [
+    0.01723,
+    0.010372999999999999,
+    0.009555
+   ],
+   "prepare": [
+    0.016894,
+    0.010176,
+    0.009382
+   ],
+   "count": 307,
+   "work": 324
+  },
+  {
+   "graph": "facebook-artist",
+   "pattern": "lookup",
+   "system": "duckdb",
+   "threads": 2,
+   "seconds": [
+    0.003679507000015292,
+    0.0031404830001520168,
+    0.002873717999591463
+   ],
+   "count": 307
+  },
+  {
+   "graph": "facebook-artist",
+   "pattern": "lookup",
+   "system": "kuzu",
+   "threads": 2,
+   "seconds": [
+    0.004250228999808314,
+    0.004394508000132191,
+    0.003732051000042702
+   ],
+   "count": 307
+  },
+  {
+   "graph": "github",
+   "pattern": "triangle",
+   "system": "wedge",
+   "threads": 1,
+   "seconds": [
+    0.066528,
+    0.065728,
+    0.066197
+   ],
+   "prepare": [
+    0.017486,
+    0.017114,
+    0.017284
+   ],
+   "count": 523810,
+   "work": 4260341
+  },
+  {
+   "graph": "github",
+   "pattern": "triangle",
+   "system": "wedge, no split",
+   "threads": 1,
+   "seconds": [
+    0.063224,
+    0.062228,
+    0.061168
+   ],
+   "prepare": [
+    0.016475,
+    0.01589,
+    0.015955
+   ],
+   "count": 523810,
+   "work": 4260341
+  },
+  {
+   "graph": "github",
+   "pattern": "triangle",
+   "system": "duckdb",
+   "threads": 1,
+   "seconds": [
+    2.2218249079996895,
+    2.346194382000249,
+    2.237813590999849
+   ],
+   "count": 523810
+  },
+  {
+   "graph": "github",
+   "pattern": "triangle",
+   "system": "kuzu",
+   "threads": 1,
+   "seconds": [
+    0.4261788210001214,
+    0.4052055889997064,
+    0.3909171770001194
+   ],
+   "count": 523810
+  },
+  {
+   "graph": "github",
+   "pattern": "triangle",
+   "system": "wedge",
+   "threads": 2,
+   "seconds": [
+    0.039646,
+    0.035279,
+    0.036085
+   ],
+   "prepare": [
+    0.015509,
+    0.009566,
+    0.009444
+   ],
+   "count": 523810,
+   "work": 4634653
+  },
+  {
+   "graph": "github",
+   "pattern": "triangle",
+   "system": "wedge, no split",
+   "threads": 2,
+   "seconds": [
+    0.045068,
+    0.034787,
+    0.035750000000000004
+   ],
+   "prepare": [
+    0.019164,
+    0.01011,
+    0.00893
+   ],
+   "count": 523810,
+   "work": 4634653
+  },
+  {
+   "graph": "github",
+   "pattern": "triangle",
+   "system": "duckdb",
+   "threads": 2,
+   "seconds": [
+    1.2873834729998634,
+    1.1189283839999007,
+    1.1579688399997394
+   ],
+   "count": 523810
+  },
+  {
+   "graph": "github",
+   "pattern": "triangle",
+   "system": "kuzu",
+   "threads": 2,
+   "seconds": [
+    0.3999310819999664,
+    0.40932689400005984,
+    0.44399302399961016
+   ],
+   "count": 523810
+  },
+  {
+   "graph": "github",
+   "pattern": "4-clique",
+   "system": "wedge",
+   "threads": 1,
+   "seconds": [
+    0.21777000000000002,
+    0.234696,
+    0.20230800000000002
+   ],
+   "prepare": [
+    0.016804,
+    0.022968,
+    0.016934
+   ],
+   "count": 691245,
+   "work": 16338776
+  },
+  {
+   "graph": "github",
+   "pattern": "4-clique",
+   "system": "wedge, no split",
+   "threads": 1,
+   "seconds": [
+    0.20836300000000002,
+    0.209252,
+    0.208455
+   ],
+   "prepare": [
+    0.016692,
+    0.017787,
+    0.018778
+   ],
+   "count": 691245,
+   "work": 16338776
+  },
+  {
+   "graph": "github",
+   "pattern": "4-clique",
+   "system": "duckdb",
+   "threads": 1,
+   "failure": "timed out"
+  },
+  {
+   "graph": "github",
+   "pattern": "4-clique",
+   "system": "kuzu",
+   "threads": 1,
+   "seconds": [
+    1.8575147900000957,
+    1.6642210129998602,
+    1.602723535000223
+   ],
+   "count": 691245
+  },
+  {
+   "graph": "github",
+   "pattern": "4-clique",
+   "system": "wedge",
+   "threads": 2,
+   "seconds": [
+    0.118237,
+    0.10824,
+    0.108884
+   ],
+   "prepare": [
+    0.012386,
+    0.010978,
+    0.011763
+   ],
+   "count": 691245,
+   "work": 16713088
+  },
+  {
+   "graph": "github",
+   "pattern": "4-clique",
+   "system": "wedge, no split",
+   "threads": 2,
+   "seconds": [
+    0.117238,
+    0.108396,
+    0.114284
+   ],
+   "prepare": [
+    0.011681,
+    0.010108,
+    0.011312
+   ],
+   "count": 691245,
+   "work": 16713088
+  },
+  {
+   "graph": "github",
+   "pattern": "4-clique",
+   "system": "duckdb",
+   "threads": 2,
+   "failure": "timed out"
+  },
+  {
+   "graph": "github",
+   "pattern": "4-clique",
+   "system": "kuzu",
+   "threads": 2,
+   "seconds": [
+    1.6495164099997055,
+    1.636677562999921,
+    1.6235850530001699
+   ],
+   "count": 691245
+  },
+  {
+   "graph": "github",
+   "pattern": "diamond",
+   "system": "wedge",
+   "threads": 1,
+   "seconds": [
+    0.17031600000000002,
+    0.17150500000000002,
+    0.184898
+   ],
+   "prepare": [
+    0.015246,
+    0.015382,
+    0.015817
+   ],
+   "count": 5919886,
+   "work": 29615968
+  },
+  {
+   "graph": "github",
+   "pattern": "diamond",
+   "system": "wedge, no split",
+   "threads": 1,
+   "seconds": [
+    0.163132,
+    0.17314100000000002,
+    0.174899
+   ],
+   "prepare": [
+    0.015772,
+    0.016075,
+    0.017198
+   ],
+   "count": 5919886,
+   "work": 27889924
+  },
+  {
+   "graph": "github",
+   "pattern": "diamond",
+   "system": "duckdb",
+   "threads": 1,
+   "seconds": [
+    10.899428485000044,
+    10.693852200000038,
+    10.856588794000345
+   ],
+   "count": 5919886
+  },
+  {
+   "graph": "github",
+   "pattern": "diamond",
+   "system": "kuzu",
+   "threads": 1,
+   "failure": "out of memory"
+  },
+  {
+   "graph": "github",
+   "pattern": "diamond",
+   "system": "wedge",
+   "threads": 2,
+   "seconds": [
+    0.10372999999999999,
+    0.109707,
+    0.092686
+   ],
+   "prepare": [
+    0.012773,
+    0.0106,
+    0.009991
+   ],
+   "count": 5919886,
+   "work": 29990280
+  },
+  {
+   "graph": "github",
+   "pattern": "diamond",
+   "system": "wedge, no split",
+   "threads": 2,
+   "seconds": [
+    0.092751,
+    0.088427,
+    0.09323
+   ],
+   "prepare": [
+    0.011095,
+    0.009507,
+    0.009518
+   ],
+   "count": 5919886,
+   "work": 28264236
+  },
+  {
+   "graph": "github",
+   "pattern": "diamond",
+   "system": "duckdb",
+   "threads": 2,
+   "seconds": [
+    6.4736108229999445,
+    6.805163798000194,
+    6.604946101999758
+   ],
+   "count": 5919886
+  },
+  {
+   "graph": "github",
+   "pattern": "diamond",
+   "system": "kuzu",
+   "threads": 2,
+   "failure": "out of memory"
+  },
+  {
+   "graph": "github",
+   "pattern": "4-cycle",
+   "system": "wedge",
+   "threads": 1,
+   "seconds": [
+    2.406787,
+    2.375075,
+    2.3824099999999997
+   ],
+   "prepare": [
+    0.018994,
+    0.019541,
+    0.016866
+   ],
+   "count": 19744677,
+   "work": 311871694
+  },
+  {
+   "graph": "github",
+   "pattern": "4-cycle",
+   "system": "wedge, no split",
+   "threads": 1,
+   "seconds": [
+    2.503147,
+    2.602012,
+    2.495543
+   ],
+   "prepare": [
+    0.017477,
+    0.018511,
+    0.017771
+   ],
+   "count": 19744677,
+   "work": 311871694
+  },
+  {
+   "graph": "github",
+   "pattern": "4-cycle",
+   "system": "duckdb",
+   "threads": 1,
+   "seconds": [
+    13.919543440000325,
+    13.252123391000168,
+    14.219748273999812
+   ],
+   "count": 19744677
+  },
+  {
+   "graph": "github",
+   "pattern": "4-cycle",
+   "system": "kuzu",
+   "threads": 1,
+   "seconds": [
+    15.917781353999999,
+    15.091095703000065,
+    15.032356011000047
+   ],
+   "count": 19744677
+  },
+  {
+   "graph": "github",
+   "pattern": "4-cycle",
+   "system": "wedge",
+   "threads": 2,
+   "seconds": [
+    1.262189,
+    1.243431,
+    2.249767
+   ],
+   "prepare": [
+    0.011556,
+    0.011199,
+    0.011565
+   ],
+   "count": 19744677,
+   "work": 312246006
+  },
+  {
+   "graph": "github",
+   "pattern": "4-cycle",
+   "system": "wedge, no split",
+   "threads": 2,
+   "seconds": [
+    1.25263,
+    1.235731,
+    1.247346
+   ],
+   "prepare": [
+    0.011552,
+    0.010414,
+    0.009655
+   ],
+   "count": 19744677,
+   "work": 312246006
+  },
+  {
+   "graph": "github",
+   "pattern": "4-cycle",
+   "system": "duckdb",
+   "threads": 2,
+   "seconds": [
+    8.127771705000214,
+    7.930479466999714,
+    7.85063923000007
+   ],
+   "count": 19744677
+  },
+  {
+   "graph": "github",
+   "pattern": "4-cycle",
+   "system": "kuzu",
+   "threads": 2,
+   "seconds": [
+    15.4014264059997,
+    15.48116151999966,
+    15.12091383400002
+   ],
+   "count": 19744677
+  },
+  {
+   "graph": "github",
+   "pattern": "3-path",
+   "system": "wedge",
+   "threads": 1,
+   "seconds": [
+    0.022144999999999998,
+    0.020306,
+    0.020265
+   ],
+   "prepare": [
+    0.016978,
+    0.015157,
+    0.015167
+   ],
+   "count": 711025942,
+   "work": 31843115
+  },
+  {
+   "graph": "github",
+   "pattern": "3-path",
+   "system": "wedge, no split",
+   "threads": 1,
+   "seconds": [
+    0.454737,
+    0.46603900000000004,
+    0.46101499999999995
+   ],
+   "prepare": [
+    0.014712,
+    0.018411,
+    0.017402
+   ],
+   "count": 711025942,
+   "work": 742607920
+  },
+  {
+   "graph": "github",
+   "pattern": "3-path",
+   "system": "duckdb",
+   "threads": 1,
+   "seconds": [
+    2.5341094540003724,
+    2.3393433439996443,
+    2.4450600000000122
+   ],
+   "count": 711025942
+  },
+  {
+   "graph": "github",
+   "pattern": "3-path",
+   "system": "kuzu",
+   "threads": 1,
+   "seconds": [
+    1.1133073279997916,
+    1.1151175360000707,
+    1.0966820030002964
+   ],
+   "count": 711025942
+  },
+  {
+   "graph": "github",
+   "pattern": "3-path",
+   "system": "wedge",
+   "threads": 2,
+   "seconds": [
+    0.014844,
+    0.011811,
+    0.011575
+   ],
+   "prepare": [
+    0.011779,
+    0.008846,
+    0.008545
+   ],
+   "count": 711025942,
+   "work": 31843115
+  },
+  {
+   "graph": "github",
+   "pattern": "3-path",
+   "system": "wedge, no split",
+   "threads": 2,
+   "seconds": [
+    0.240837,
+    1.029032,
+    0.238411
+   ],
+   "prepare": [
+    0.011988,
+    0.010283,
+    0.010852
+   ],
+   "count": 711025942,
+   "work": 742982232
+  },
+  {
+   "graph": "github",
+   "pattern": "3-path",
+   "system": "duckdb",
+   "threads": 2,
+   "seconds": [
+    1.2453764500000943,
+    1.2769007930000953,
+    1.2484190260001924
+   ],
+   "count": 711025942
+  },
+  {
+   "graph": "github",
+   "pattern": "3-path",
+   "system": "kuzu",
+   "threads": 2,
+   "seconds": [
+    1.1114282379999167,
+    1.1266273259998343,
+    1.1005617420000817
+   ],
+   "count": 711025942
+  },
+  {
+   "graph": "github",
+   "pattern": "lookup",
+   "system": "wedge",
+   "threads": 1,
+   "seconds": [
+    0.005099,
+    0.0033910000000000004,
+    0.003163
+   ],
+   "prepare": [
+    0.005079,
+    0.00338,
+    0.003154
+   ],
+   "count": 1783,
+   "work": 1784
+  },
+  {
+   "graph": "github",
+   "pattern": "lookup",
+   "system": "wedge, no split",
+   "threads": 1,
+   "seconds": [
+    0.005169,
+    0.003871,
+    0.0034980000000000002
+   ],
+   "prepare": [
+    0.00515,
+    0.003861,
+    0.003488
+   ],
+   "count": 1783,
+   "work": 1784
+  },
+  {
+   "graph": "github",
+   "pattern": "lookup",
+   "system": "duckdb",
+   "threads": 1,
+   "seconds": [
+    0.004796449999957986,
+    0.0018920740003522951,
+    0.0018197589997726027
+   ],
+   "count": 1783
+  },
+  {
+   "graph": "github",
+   "pattern": "lookup",
+   "system": "kuzu",
+   "threads": 1,
+   "seconds": [
+    0.003757504999612138,
+    0.0018972210000356426,
+    0.0016308469998875808
+   ],
+   "count": 1783
+  },
+  {
+   "graph": "github",
+   "pattern": "lookup",
+   "system": "wedge",
+   "threads": 2,
+   "seconds": [
+    0.005424,
+    0.003411,
+    0.003309
+   ],
+   "prepare": [
+    0.005049,
+    0.003298,
+    0.003224
+   ],
+   "count": 1783,
+   "work": 1784
+  },
+  {
+   "graph": "github",
+   "pattern": "lookup",
+   "system": "wedge, no split",
+   "threads": 2,
+   "seconds": [
+    0.005563,
+    0.0039059999999999997,
+    0.003488
+   ],
+   "prepare": [
+    0.005071,
+    0.003701,
+    0.003297
+   ],
+   "count": 1783,
+   "work": 1784
+  },
+  {
+   "graph": "github",
+   "pattern": "lookup",
+   "system": "duckdb",
+   "threads": 2,
+   "seconds": [
+    0.002575869999873248,
+    0.0019167129999004828,
+    0.0019744020000871387
+   ],
+   "count": 1783
+  },
+  {
+   "graph": "github",
+   "pattern": "lookup",
+   "system": "kuzu",
+   "threads": 2,
+   "seconds": [
+    0.0025440260001232673,
+    0.0022290150000117137,
+    0.0019217779999962659
+   ],
+   "count": 1783
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "triangle",
+   "system": "wedge",
+   "threads": 1,
+   "seconds": [
+    0.08821899999999999,
+    0.086493,
+    0.08718000000000001
+   ],
+   "prepare": [
+    0.036239,
+    0.034884,
+    0.033929
+   ],
+   "count": 664332,
+   "work": 5091532
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "triangle",
+   "system": "wedge, no split",
+   "threads": 1,
+   "seconds": [
+    0.089938,
+    0.084843,
+    0.083756
+   ],
+   "prepare": [
+    0.036755,
+    0.034383,
+    0.034378
+   ],
+   "count": 664332,
+   "work": 5091532
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "triangle",
+   "system": "duckdb",
+   "threads": 1,
+   "seconds": [
+    0.5139565180002137,
+    0.4156221379998897,
+    0.43258314500008055
+   ],
+   "count": 664332
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "triangle",
+   "system": "kuzu",
+   "threads": 1,
+   "seconds": [
+    0.3828460649997396,
+    0.4069361670003673,
+    0.43313813099985055
+   ],
+   "count": 664332
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "triangle",
+   "system": "wedge",
+   "threads": 2,
+   "seconds": [
+    0.062425,
+    0.049271,
+    0.050165
+   ],
+   "prepare": [
+    0.033977,
+    0.021493,
+    0.020185
+   ],
+   "count": 664332,
+   "work": 5043226
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "triangle",
+   "system": "wedge, no split",
+   "threads": 2,
+   "seconds": [
+    0.053159,
+    0.053285,
+    0.046822
+   ],
+   "prepare": [
+    0.023791,
+    0.020517,
+    0.019353
+   ],
+   "count": 664332,
+   "work": 5043226
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "triangle",
+   "system": "duckdb",
+   "threads": 2,
+   "seconds": [
+    0.2510795789999065,
+    0.24662889599994742,
+    0.2554482049999933
+   ],
+   "count": 664332
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "triangle",
+   "system": "kuzu",
+   "threads": 2,
+   "seconds": [
+    0.46587757599991164,
+    0.4318464910002149,
+    0.3938958679996176
+   ],
+   "count": 664332
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "4-clique",
+   "system": "wedge",
+   "threads": 1,
+   "seconds": [
+    0.165988,
+    0.16208,
+    0.163636
+   ],
+   "prepare": [
+    0.03049,
+    0.029993,
+    0.030144
+   ],
+   "count": 633995,
+   "work": 13103733
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "4-clique",
+   "system": "wedge, no split",
+   "threads": 1,
+   "seconds": [
+    0.18479600000000002,
+    0.18448799999999999,
+    0.19474000000000002
+   ],
+   "prepare": [
+    0.034263,
+    0.036068,
+    0.045224
+   ],
+   "count": 633995,
+   "work": 13103733
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "4-clique",
+   "system": "duckdb",
+   "threads": 1,
+   "seconds": [
+    13.066663273999893,
+    14.333751930999824,
+    12.65737176399989
+   ],
+   "count": 633995
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "4-clique",
+   "system": "kuzu",
+   "threads": 1,
+   "seconds": [
+    1.5645647619999181,
+    1.3079701639999257,
+    1.3711415610000586
+   ],
+   "count": 633995
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "4-clique",
+   "system": "wedge",
+   "threads": 2,
+   "seconds": [
+    0.102357,
+    0.097164,
+    0.110499
+   ],
+   "prepare": [
+    0.024664,
+    0.021163,
+    0.020338
+   ],
+   "count": 633995,
+   "work": 13055427
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "4-clique",
+   "system": "wedge, no split",
+   "threads": 2,
+   "seconds": [
+    0.102702,
+    0.10214699999999999,
+    0.10625100000000001
+   ],
+   "prepare": [
+    0.025603,
+    0.020642,
+    0.020851
+   ],
+   "count": 633995,
+   "work": 13055427
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "4-clique",
+   "system": "duckdb",
+   "threads": 2,
+   "seconds": [
+    7.068238930999996,
+    7.289629047999824,
+    6.916393634000087
+   ],
+   "count": 633995
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "4-clique",
+   "system": "kuzu",
+   "threads": 2,
+   "seconds": [
+    1.361478034999891,
+    1.3449926289999894,
+    1.4115771540000424
+   ],
+   "count": 633995
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "diamond",
+   "system": "wedge",
+   "threads": 1,
+   "seconds": [
+    0.156809,
+    0.137512,
+    0.136102
+   ],
+   "prepare": [
+    0.055069,
+    0.035004,
+    0.034424
+   ],
+   "count": 1509525,
+   "work": 13391172
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "diamond",
+   "system": "wedge, no split",
+   "threads": 1,
+   "seconds": [
+    0.140079,
+    0.145706,
+    0.143993
+   ],
+   "prepare": [
+    0.034494,
+    0.03575,
+    0.036973
+   ],
+   "count": 1509525,
+   "work": 13391172
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "diamond",
+   "system": "duckdb",
+   "threads": 1,
+   "seconds": [
+    1.4402667869999277,
+    1.3408785290002925,
+    1.4033428660000027
+   ],
+   "count": 1509525
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "diamond",
+   "system": "kuzu",
+   "threads": 1,
+   "seconds": [
+    1.5064008080003077,
+    1.4433885930002361,
+    1.3239554299998417
+   ],
+   "count": 1509525
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "diamond",
+   "system": "wedge",
+   "threads": 2,
+   "seconds": [
+    0.108607,
+    0.073235,
+    0.07929
+   ],
+   "prepare": [
+    0.028043,
+    0.019253,
+    0.021594
+   ],
+   "count": 1509525,
+   "work": 13342866
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "diamond",
+   "system": "wedge, no split",
+   "threads": 2,
+   "seconds": [
+    0.076823,
+    0.120338,
+    0.09024499999999999
+   ],
+   "prepare": [
+    0.022464,
+    0.029983,
+    0.024485
+   ],
+   "count": 1509525,
+   "work": 13342866
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "diamond",
+   "system": "duckdb",
+   "threads": 2,
+   "seconds": [
+    0.7083474729997761,
+    0.7002053460000752,
+    0.7028814390000662
+   ],
+   "count": 1509525
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "diamond",
+   "system": "kuzu",
+   "threads": 2,
+   "seconds": [
+    1.3876148459999058,
+    1.435989286000222,
+    1.4102097360000698
+   ],
+   "count": 1509525
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "4-cycle",
+   "system": "wedge",
+   "threads": 1,
+   "seconds": [
+    0.618327,
+    0.669121,
+    0.648927
+   ],
+   "prepare": [
+    0.030623,
+    0.035782,
+    0.035823
+   ],
+   "count": 3732577,
+   "work": 54354626
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "4-cycle",
+   "system": "wedge, no split",
+   "threads": 1,
+   "seconds": [
+    0.640773,
+    0.605146,
+    0.5862900000000001
+   ],
+   "prepare": [
+    0.038744,
+    0.02999,
+    0.02897
+   ],
+   "count": 3732577,
+   "work": 54354626
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "4-cycle",
+   "system": "duckdb",
+   "threads": 1,
+   "seconds": [
+    1.202042414999596,
+    1.125321576999795,
+    1.004385338999782
+   ],
+   "count": 3732577
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "4-cycle",
+   "system": "kuzu",
+   "threads": 1,
+   "seconds": [
+    2.9842177209998226,
+    3.0101594869997825,
+    2.9463476330001868
+   ],
+   "count": 3732577
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "4-cycle",
+   "system": "wedge",
+   "threads": 2,
+   "seconds": [
+    0.535358,
+    0.33863299999999996,
+    0.532683
+   ],
+   "prepare": [
+    0.023532,
+    0.022371,
+    0.018398
+   ],
+   "count": 3732577,
+   "work": 54306320
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "4-cycle",
+   "system": "wedge, no split",
+   "threads": 2,
+   "seconds": [
+    0.325357,
+    0.32722199999999996,
+    0.41024299999999997
+   ],
+   "prepare": [
+    0.020662,
+    0.018439,
+    0.018987
+   ],
+   "count": 3732577,
+   "work": 54306320
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "4-cycle",
+   "system": "duckdb",
+   "threads": 2,
+   "seconds": [
+    0.5979036700000506,
+    0.5951959090002674,
+    0.580381535000015
+   ],
+   "count": 3732577
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "4-cycle",
+   "system": "kuzu",
+   "threads": 2,
+   "seconds": [
+    2.9176236999996945,
+    2.8988822620003702,
+    2.954431864000071
+   ],
+   "count": 3732577
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "3-path",
+   "system": "wedge",
+   "threads": 1,
+   "seconds": [
+    0.042399,
+    0.039425,
+    0.039024
+   ],
+   "prepare": [
+    0.033324,
+    0.030243,
+    0.030027
+   ],
+   "count": 57478954,
+   "work": 6042871
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "3-path",
+   "system": "wedge, no split",
+   "threads": 1,
+   "seconds": [
+    0.113258,
+    0.108364,
+    0.108954
+   ],
+   "prepare": [
+    0.032542,
+    0.02845,
+    0.028786
+   ],
+   "count": 57478954,
+   "work": 63098381
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "3-path",
+   "system": "duckdb",
+   "threads": 1,
+   "seconds": [
+    0.3643371460002527,
+    0.3384219739996297,
+    0.30029400199964584
+   ],
+   "count": 57478954
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "3-path",
+   "system": "kuzu",
+   "threads": 1,
+   "seconds": [
+    0.3847571149999567,
+    0.3620605409996642,
+    0.37159607700004926
+   ],
+   "count": 57478954
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "3-path",
+   "system": "wedge",
+   "threads": 2,
+   "seconds": [
+    0.03022,
+    0.026741,
+    0.029854
+   ],
+   "prepare": [
+    0.024829,
+    0.018514,
+    0.01822
+   ],
+   "count": 57478954,
+   "work": 6042871
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "3-path",
+   "system": "wedge, no split",
+   "threads": 2,
+   "seconds": [
+    0.07037,
+    0.065138,
+    0.064264
+   ],
+   "prepare": [
+    0.023459,
+    0.018419,
+    0.01811
+   ],
+   "count": 57478954,
+   "work": 63050075
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "3-path",
+   "system": "duckdb",
+   "threads": 2,
+   "seconds": [
+    0.19532548100005442,
+    0.19692105400008586,
+    0.20088824100002967
+   ],
+   "count": 57478954
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "3-path",
+   "system": "kuzu",
+   "threads": 2,
+   "seconds": [
+    0.36158895800008395,
+    0.3614978499999779,
+    0.3791795550000643
+   ],
+   "count": 57478954
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "lookup",
+   "system": "wedge",
+   "threads": 1,
+   "seconds": [
+    0.008688000000000001,
+    0.005092,
+    0.004723
+   ],
+   "prepare": [
+    0.008675,
+    0.005087,
+    0.004718
+   ],
+   "count": 35,
+   "work": 38
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "lookup",
+   "system": "wedge, no split",
+   "threads": 1,
+   "seconds": [
+    0.009436,
+    0.006343,
+    0.005254
+   ],
+   "prepare": [
+    0.009422,
+    0.006338,
+    0.005249
+   ],
+   "count": 35,
+   "work": 38
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "lookup",
+   "system": "duckdb",
+   "threads": 1,
+   "seconds": [
+    0.003668923000077484,
+    0.0022991200003161794,
+    0.0018166390000260435
+   ],
+   "count": 35
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "lookup",
+   "system": "kuzu",
+   "threads": 1,
+   "seconds": [
+    0.00412437700015289,
+    0.002864596000108577,
+    0.0023197729997264105
+   ],
+   "count": 35
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "lookup",
+   "system": "wedge",
+   "threads": 2,
+   "seconds": [
+    0.010145000000000001,
+    0.005646,
+    0.005484
+   ],
+   "prepare": [
+    0.009737,
+    0.005423,
+    0.005201
+   ],
+   "count": 35,
+   "work": 38
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "lookup",
+   "system": "wedge, no split",
+   "threads": 2,
+   "seconds": [
+    0.009921,
+    0.006508,
+    0.005577
+   ],
+   "prepare": [
+    0.009477,
+    0.006318,
+    0.005464
+   ],
+   "count": 35,
+   "work": 38
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "lookup",
+   "system": "duckdb",
+   "threads": 2,
+   "seconds": [
+    0.0029401110000435438,
+    0.002365578000080859,
+    0.0020048139999744308
+   ],
+   "count": 35
+  },
+  {
+   "graph": "deezer-hr",
+   "pattern": "lookup",
+   "system": "kuzu",
+   "threads": 2,
+   "seconds": [
+    0.003874556000027951,
+    0.002535959999931947,
+    0.002680136999970273
+   ],
+   "count": 35
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "triangle",
+   "system": "wedge",
+   "threads": 1,
+   "seconds": [
+    0.053367,
+    0.053724,
+    0.053489999999999996
+   ],
+   "prepare": [
+    0.008625,
+    0.010042,
+    0.009696
+   ],
+   "count": 9595609,
+   "work": 12944545
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "triangle",
+   "system": "wedge, no split",
+   "threads": 1,
+   "seconds": [
+    0.051581,
+    0.053120999999999995,
+    0.053161
+   ],
+   "prepare": [
+    0.008663,
+    0.009718,
+    0.009384
+   ],
+   "count": 9595609,
+   "work": 12944545
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "triangle",
+   "system": "duckdb",
+   "threads": 1,
+   "seconds": [
+    0.5019782690001193,
+    0.4799623750000137,
+    0.4889987100000326
+   ],
+   "count": 9595609
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "triangle",
+   "system": "kuzu",
+   "threads": 1,
+   "seconds": [
+    0.35066721600014716,
+    0.3425039429998833,
+    0.3042116990000068
+   ],
+   "count": 9595609
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "triangle",
+   "system": "wedge",
+   "threads": 2,
+   "seconds": [
+    0.031332,
+    0.035818,
+    0.029470999999999997
+   ],
+   "prepare": [
+    0.007272,
+    0.005563,
+    0.005389
+   ],
+   "count": 9595609,
+   "work": 13046251
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "triangle",
+   "system": "wedge, no split",
+   "threads": 2,
+   "seconds": [
+    0.030592,
+    0.033477,
+    0.028197
+   ],
+   "prepare": [
+    0.007855,
+    0.005485,
+    0.005553
+   ],
+   "count": 9595609,
+   "work": 13046251
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "triangle",
+   "system": "duckdb",
+   "threads": 2,
+   "seconds": [
+    0.34037927500003207,
+    0.3446378599996933,
+    0.3848893549998138
+   ],
+   "count": 9595609
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "triangle",
+   "system": "kuzu",
+   "threads": 2,
+   "seconds": [
+    0.3054550140000174,
+    0.34026972700030456,
+    0.33472582100012005
+   ],
+   "count": 9595609
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "4-clique",
+   "system": "wedge",
+   "threads": 1,
+   "seconds": [
+    3.648091,
+    4.197852,
+    4.015642
+   ],
+   "prepare": [
+    0.009525,
+    0.024706,
+    0.014671
+   ],
+   "count": 414477742,
+   "work": 624643608
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "4-clique",
+   "system": "wedge, no split",
+   "threads": 1,
+   "seconds": [
+    3.829533,
+    3.768046,
+    3.699038
+   ],
+   "prepare": [
+    0.011103,
+    0.011264,
+    0.010852
+   ],
+   "count": 414477742,
+   "work": 624643608
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "4-clique",
+   "system": "duckdb",
+   "threads": 1,
+   "failure": "timed out"
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "4-clique",
+   "system": "kuzu",
+   "threads": 1,
+   "failure": "out of memory"
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "4-clique",
+   "system": "wedge",
+   "threads": 2,
+   "seconds": [
+    1.870197,
+    1.864415,
+    1.843385
+   ],
+   "prepare": [
+    0.007684,
+    0.006534,
+    0.006111
+   ],
+   "count": 414477742,
+   "work": 624745314
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "4-clique",
+   "system": "wedge, no split",
+   "threads": 2,
+   "seconds": [
+    1.899615,
+    1.800694,
+    2.20961
+   ],
+   "prepare": [
+    0.007176,
+    0.00601,
+    0.006684
+   ],
+   "count": 414477742,
+   "work": 624745314
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "4-clique",
+   "system": "duckdb",
+   "threads": 2,
+   "failure": "timed out"
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "4-clique",
+   "system": "kuzu",
+   "threads": 2,
+   "failure": "out of memory"
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "diamond",
+   "system": "wedge",
+   "threads": 1,
+   "seconds": [
+    1.933542,
+    1.916234,
+    1.8267490000000002
+   ],
+   "prepare": [
+    0.009085,
+    0.013623,
+    0.012833
+   ],
+   "count": 611425604,
+   "work": 780777319
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "diamond",
+   "system": "wedge, no split",
+   "threads": 1,
+   "seconds": [
+    1.611632,
+    1.636021,
+    1.657257
+   ],
+   "prepare": [
+    0.00922,
+    0.009584,
+    0.009951
+   ],
+   "count": 611425604,
+   "work": 773742497
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "diamond",
+   "system": "duckdb",
+   "threads": 1,
+   "seconds": [
+    9.428807965000033,
+    9.503599757999837,
+    10.069140765000157
+   ],
+   "count": 611425604
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "diamond",
+   "system": "kuzu",
+   "threads": 1,
+   "seconds": [
+    5.150658131,
+    4.499656231999779,
+    4.9964136159997
+   ],
+   "count": 611425604
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "diamond",
+   "system": "wedge",
+   "threads": 2,
+   "seconds": [
+    0.981917,
+    0.983568,
+    0.948187
+   ],
+   "prepare": [
+    0.009796,
+    0.006245,
+    0.008126
+   ],
+   "count": 611425604,
+   "work": 780879025
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "diamond",
+   "system": "wedge, no split",
+   "threads": 2,
+   "seconds": [
+    0.851268,
+    0.852046,
+    0.857054
+   ],
+   "prepare": [
+    0.007874,
+    0.006803,
+    0.006315
+   ],
+   "count": 611425604,
+   "work": 773844203
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "diamond",
+   "system": "duckdb",
+   "threads": 2,
+   "seconds": [
+    6.029578653000044,
+    6.100773849999769,
+    5.73753352499989
+   ],
+   "count": 611425604
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "diamond",
+   "system": "kuzu",
+   "threads": 2,
+   "seconds": [
+    5.047619802000099,
+    4.8672267420001845,
+    4.733488278000095
+   ],
+   "count": 611425604
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "4-cycle",
+   "system": "wedge",
+   "threads": 1,
+   "seconds": [
+    3.073841,
+    3.128631,
+    2.870978
+   ],
+   "prepare": [
+    0.010007,
+    0.011001,
+    0.009971
+   ],
+   "count": 1051524484,
+   "work": 1387417772
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "4-cycle",
+   "system": "wedge, no split",
+   "threads": 1,
+   "seconds": [
+    3.0497549999999998,
+    2.98022,
+    2.922275
+   ],
+   "prepare": [
+    0.008107,
+    0.010853,
+    0.01
+   ],
+   "count": 1051524484,
+   "work": 1387417772
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "4-cycle",
+   "system": "duckdb",
+   "threads": 1,
+   "seconds": [
+    11.811406752000039,
+    11.923564064999937,
+    11.573470038000323
+   ],
+   "count": 1051524484
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "4-cycle",
+   "system": "kuzu",
+   "threads": 1,
+   "seconds": [
+    28.28758899500008,
+    28.160541721999834,
+    28.417211553000016
+   ],
+   "count": 1051524484
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "4-cycle",
+   "system": "wedge",
+   "threads": 2,
+   "seconds": [
+    1.554819,
+    1.5985939999999998,
+    2.282779
+   ],
+   "prepare": [
+    0.007947,
+    0.00629,
+    0.006017
+   ],
+   "count": 1051524484,
+   "work": 1387519478
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "4-cycle",
+   "system": "wedge, no split",
+   "threads": 2,
+   "seconds": [
+    1.514019,
+    2.3180709999999998,
+    2.368954
+   ],
+   "prepare": [
+    0.008299,
+    0.006058,
+    0.005856
+   ],
+   "count": 1051524484,
+   "work": 1387519478
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "4-cycle",
+   "system": "duckdb",
+   "threads": 2,
+   "seconds": [
+    9.364432106000095,
+    9.553118347000236,
+    9.653293597000356
+   ],
+   "count": 1051524484
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "4-cycle",
+   "system": "kuzu",
+   "threads": 2,
+   "seconds": [
+    28.91911607899965,
+    28.498819553999965,
+    28.381883818999995
+   ],
+   "count": 1051524484
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "3-path",
+   "system": "wedge",
+   "threads": 1,
+   "seconds": [
+    0.011311,
+    0.010992,
+    0.010873
+   ],
+   "prepare": [
+    0.008482,
+    0.008121,
+    0.008055
+   ],
+   "count": 1667058505,
+   "work": 18995104
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "3-path",
+   "system": "wedge, no split",
+   "threads": 1,
+   "seconds": [
+    0.28279699999999997,
+    0.285353,
+    0.28823499999999996
+   ],
+   "prepare": [
+    0.009341,
+    0.010432,
+    0.011244
+   ],
+   "count": 1667058505,
+   "work": 1685857849
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "3-path",
+   "system": "duckdb",
+   "threads": 1,
+   "seconds": [
+    4.59772265599986,
+    4.556469260000085,
+    4.509192245000122
+   ],
+   "count": 1667058505
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "3-path",
+   "system": "kuzu",
+   "threads": 1,
+   "seconds": [
+    0.7922421549997125,
+    0.8078610890001983,
+    0.8235973790001481
+   ],
+   "count": 1667058505
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "3-path",
+   "system": "wedge",
+   "threads": 2,
+   "seconds": [
+    0.010268,
+    0.007233,
+    0.006338
+   ],
+   "prepare": [
+    0.008627,
+    0.005341,
+    0.00464
+   ],
+   "count": 1667058505,
+   "work": 18995104
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "3-path",
+   "system": "wedge, no split",
+   "threads": 2,
+   "seconds": [
+    0.145423,
+    0.132723,
+    0.133693
+   ],
+   "prepare": [
+    0.013681,
+    0.006271,
+    0.005919
+   ],
+   "count": 1667058505,
+   "work": 1685959555
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "3-path",
+   "system": "duckdb",
+   "threads": 2,
+   "seconds": [
+    2.6458604439999363,
+    2.776029446999928,
+    2.7360215349999635
+   ],
+   "count": 1667058505
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "3-path",
+   "system": "kuzu",
+   "threads": 2,
+   "seconds": [
+    0.8190609240000413,
+    0.8399472759997479,
+    0.8377374800002144
+   ],
+   "count": 1667058505
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "lookup",
+   "system": "wedge",
+   "threads": 1,
+   "seconds": [
+    0.002438,
+    0.001753,
+    0.0015719999999999998
+   ],
+   "prepare": [
+    0.002407,
+    0.001743,
+    0.001563
+   ],
+   "count": 1535,
+   "work": 1549
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "lookup",
+   "system": "wedge, no split",
+   "threads": 1,
+   "seconds": [
+    0.002031,
+    0.001651,
+    0.001563
+   ],
+   "prepare": [
+    0.002013,
+    0.001642,
+    0.001554
+   ],
+   "count": 1535,
+   "work": 1549
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "lookup",
+   "system": "duckdb",
+   "threads": 1,
+   "seconds": [
+    0.0027708929997061205,
+    0.0020120749995840015,
+    0.001957148000201414
+   ],
+   "count": 1535
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "lookup",
+   "system": "kuzu",
+   "threads": 1,
+   "seconds": [
+    0.0028949709999324114,
+    0.002307379999820114,
+    0.0021044390000497515
+   ],
+   "count": 1535
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "lookup",
+   "system": "wedge",
+   "threads": 2,
+   "seconds": [
+    0.002391,
+    0.002121,
+    0.001781
+   ],
+   "prepare": [
+    0.001979,
+    0.001943,
+    0.001632
+   ],
+   "count": 1535,
+   "work": 1549
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "lookup",
+   "system": "wedge, no split",
+   "threads": 2,
+   "seconds": [
+    0.002278,
+    0.0016909999999999998,
+    0.001746
+   ],
+   "prepare": [
+    0.002045,
+    0.001597,
+    0.001665
+   ],
+   "count": 1535,
+   "work": 1549
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "lookup",
+   "system": "duckdb",
+   "threads": 2,
+   "seconds": [
+    0.0027944250000473403,
+    0.0020531529999061604,
+    0.0018631540001479152
+   ],
+   "count": 1535
+  },
+  {
+   "graph": "wiki-squirrel",
+   "pattern": "lookup",
+   "system": "kuzu",
+   "threads": 2,
+   "seconds": [
+    0.0025935990001926257,
+    0.0021744149998994544,
+    0.0019876709998243314
+   ],
+   "count": 1535
+  },
+  {
+   "graph": "hub-1000",
+   "pattern": "triangle",
+   "system": "wedge",
+   "threads": 1,
+   "seconds": [
+    0.000143,
+    9.999999999999999e-05,
+    9.5e-05
+   ],
+   "prepare": [
+    7.7e-05,
+    3.9e-05,
+    3.3e-05
+   ],
+   "count": 0,
+   "work": 5001
+  },
+  {
+   "graph": "hub-1000",
+   "pattern": "triangle",
+   "system": "wedge, no split",
+   "threads": 1,
+   "seconds": [
+    0.000125,
+    0.000102,
+    9.8e-05
+   ],
+   "prepare": [
+    6.2e-05,
+    3.9e-05,
+    3.7e-05
+   ],
+   "count": 0,
+   "work": 5001
+  },
+  {
+   "graph": "hub-1000",
+   "pattern": "triangle",
+   "system": "duckdb",
+   "threads": 1,
+   "seconds": [
+    0.05380544099989493,
+    0.03626884599998448,
+    0.033149896999930206
+   ],
+   "count": 0
+  },
+  {
+   "graph": "hub-1000",
+   "pattern": "triangle",
+   "system": "kuzu",
+   "threads": 1,
+   "seconds": [
+    0.003680461999920226,
+    0.0031852230004005833,
+    0.0029167079997023393
+   ],
+   "count": 0
+  },
+  {
+   "graph": "hub-2000",
+   "pattern": "triangle",
+   "system": "wedge",
+   "threads": 1,
+   "seconds": [
+    0.000349,
+    0.000201,
+    0.000205
+   ],
+   "prepare": [
+    0.000152,
+    7.4e-05,
+    6.7e-05
+   ],
+   "count": 0,
+   "work": 10001
+  },
+  {
+   "graph": "hub-2000",
+   "pattern": "triangle",
+   "system": "wedge, no split",
+   "threads": 1,
+   "seconds": [
+    0.000222,
+    0.00019700000000000002,
+    0.000203
+   ],
+   "prepare": [
+    9.7e-05,
+    7.1e-05,
+    6.2e-05
+   ],
+   "count": 0,
+   "work": 10001
+  },
+  {
+   "graph": "hub-2000",
+   "pattern": "triangle",
+   "system": "duckdb",
+   "threads": 1,
+   "seconds": [
+    0.039571871999669384,
+    0.0380159259998436,
+    0.037210470999980316
+   ],
+   "count": 0
+  },
+  {
+   "graph": "hub-2000",
+   "pattern": "triangle",
+   "system": "kuzu",
+   "threads": 1,
+   "seconds": [
+    0.0055575770002178615,
+    0.004246952999892528,
+    0.00416137100000924
+   ],
+   "count": 0
+  },
+  {
+   "graph": "hub-4000",
+   "pattern": "triangle",
+   "system": "wedge",
+   "threads": 1,
+   "seconds": [
+    0.00053,
+    0.000415,
+    0.00043599999999999997
+   ],
+   "prepare": [
+    0.000233,
+    0.000168,
+    0.000179
+   ],
+   "count": 0,
+   "work": 20001
+  },
+  {
+   "graph": "hub-4000",
+   "pattern": "triangle",
+   "system": "wedge, no split",
+   "threads": 1,
+   "seconds": [
+    0.000463,
+    0.00041600000000000003,
+    0.000441
+   ],
+   "prepare": [
+    0.000216,
+    0.000168,
+    0.000168
+   ],
+   "count": 0,
+   "work": 20001
+  },
+  {
+   "graph": "hub-4000",
+   "pattern": "triangle",
+   "system": "duckdb",
+   "threads": 1,
+   "seconds": [
+    0.259688782000012,
+    0.2511160680001012,
+    0.2432449349998933
+   ],
+   "count": 0
+  },
+  {
+   "graph": "hub-4000",
+   "pattern": "triangle",
+   "system": "kuzu",
+   "threads": 1,
+   "seconds": [
+    0.008062044999860518,
+    0.007121561000076326,
+    0.006740725000327075
+   ],
+   "count": 0
+  },
+  {
+   "graph": "hub-8000",
+   "pattern": "triangle",
+   "system": "wedge",
+   "threads": 1,
+   "seconds": [
+    0.0008680000000000001,
+    0.000755,
+    0.000736
+   ],
+   "prepare": [
+    0.000399,
+    0.000298,
+    0.00027
+   ],
+   "count": 0,
+   "work": 40001
+  },
+  {
+   "graph": "hub-8000",
+   "pattern": "triangle",
+   "system": "wedge, no split",
+   "threads": 1,
+   "seconds": [
+    0.0008910000000000001,
+    0.0007819999999999999,
+    0.000785
+   ],
+   "prepare": [
+    0.000378,
+    0.000293,
+    0.000299
+   ],
+   "count": 0,
+   "work": 40001
+  },
+  {
+   "graph": "hub-8000",
+   "pattern": "triangle",
+   "system": "duckdb",
+   "threads": 1,
+   "seconds": [
+    0.9954002009999385,
+    0.9719107349997103,
+    1.0586790749998727
+   ],
+   "count": 0
+  },
+  {
+   "graph": "hub-8000",
+   "pattern": "triangle",
+   "system": "kuzu",
+   "threads": 1,
+   "seconds": [
+    0.026190798999778053,
+    0.015256650999617705,
+    0.01426668099975359
+   ],
+   "count": 0
+  },
+  {
+   "graph": "hub-16000",
+   "pattern": "triangle",
+   "system": "wedge",
+   "threads": 1,
+   "seconds": [
+    0.0016640000000000001,
+    0.001516,
+    0.001531
+   ],
+   "prepare": [
+    0.000699,
+    0.000574,
+    0.000563
+   ],
+   "count": 0,
+   "work": 80001
+  },
+  {
+   "graph": "hub-16000",
+   "pattern": "triangle",
+   "system": "wedge, no split",
+   "threads": 1,
+   "seconds": [
+    0.001639,
+    0.001522,
+    0.0016
+   ],
+   "prepare": [
+    0.000647,
+    0.000564,
+    0.000606
+   ],
+   "count": 0,
+   "work": 80001
+  },
+  {
+   "graph": "hub-16000",
+   "pattern": "triangle",
+   "system": "duckdb",
+   "threads": 1,
+   "seconds": [
+    4.0158196860002136,
+    3.986216395000156,
+    3.8260631220000505
+   ],
+   "count": 0
+  },
+  {
+   "graph": "hub-16000",
+   "pattern": "triangle",
+   "system": "kuzu",
+   "threads": 1,
+   "seconds": [
+    0.6721616360000553,
+    0.6479711609999868,
+    0.6079237109997848
+   ],
+   "count": 0
+  },
+  {
+   "graph": "hub-32000",
+   "pattern": "triangle",
+   "system": "wedge",
+   "threads": 1,
+   "seconds": [
+    0.003539,
+    0.003268,
+    0.0032040000000000003
+   ],
+   "prepare": [
+    0.001593,
+    0.001427,
+    0.001435
+   ],
+   "count": 0,
+   "work": 160001
+  },
+  {
+   "graph": "hub-32000",
+   "pattern": "triangle",
+   "system": "wedge, no split",
+   "threads": 1,
+   "seconds": [
+    0.003359,
+    0.003238,
+    0.00321
+   ],
+   "prepare": [
+    0.001526,
+    0.001408,
+    0.001359
+   ],
+   "count": 0,
+   "work": 160001
+  },
+  {
+   "graph": "hub-32000",
+   "pattern": "triangle",
+   "system": "duckdb",
+   "threads": 1,
+   "seconds": [
+    16.583557625999674,
+    17.114462983000067,
+    16.706761778999862
+   ],
+   "count": 0
+  },
+  {
+   "graph": "hub-32000",
+   "pattern": "triangle",
+   "system": "kuzu",
+   "threads": 1,
+   "seconds": [
+    3.656242485000348,
+    3.5018150810001316,
+    3.4664221680000082
+   ],
+   "count": 0
   }
  ]
 }
